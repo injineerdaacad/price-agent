@@ -88,3 +88,7 @@ Open [http://localhost:3009](http://localhost:3009) for the app, and
   complete and a ranked table of verified sellers appear, cheapest first
 - Note the `Verified` column: pages that couldn't be fetched (blocked, timed out) are excluded
   or shown with a lower-confidence result rather than a fabricated price
+
+## Who built it
+
+Built by [Eng. Mohamed Ahmed Yusuf (Engineer Honest)](https://injineerdaacad.dev); in Somali, Injineer Maxamed Axmed Yuusuf (Injineer Daacad).
