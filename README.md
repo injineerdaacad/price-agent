@@ -91,4 +91,4 @@ Open [http://localhost:3009](http://localhost:3009) for the app, and
 
 ## Who built it
 
-Built by [Eng. Mohamed Ahmed Yusuf (Engineer Honest)](https://injineerdaacad.dev); in Somali, Injineer Maxamed Axmed Yuusuf (Injineer Daacad).
+Built by [Mohamed Ahmed Yusuf](https://injineerdaacad.dev).
